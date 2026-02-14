@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Section Navigation Dots -->
+    <div class="section-nav" id="sectionNav">
+        <div class="section-nav-dot active" data-section="Home" data-target="hero"></div>
+        <div class="section-nav-dot" data-section="Time Together" data-target="countdown"></div>
+        <div class="section-nav-dot" data-section="How We Met" data-target="how-we-met"></div>
+        <div class="section-nav-dot" data-section="First Chat" data-target="first-conversation"></div>
+        <div class="section-nav-dot" data-section="Timeline" data-target="timeline"></div>
+        <div class="section-nav-dot" data-section="Photos" data-target="gallery"></div>
+        <div class="section-nav-dot" data-section="Polaroids" data-target="polaroid-gallery"></div>
+        <div class="section-nav-dot" data-section="Science Quiz" data-target="science-quiz"></div>
+        <div class="section-nav-dot" data-section="Music" data-target="music"></div>
+        <div class="section-nav-dot" data-section="Letters" data-target="open-when"></div>
+        <div class="section-nav-dot" data-section="Love Letter" data-target="love-letter"></div>
+        <div class="section-nav-dot" data-section="Surprise" data-target="surprise"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Animated particles -->
+        <div class="particles-container"></div>
+        
+        <!-- Morphing blob background -->
+        <div class="blob-container">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="main-title glitch" data-text="Our Love Story">Our Love Story</h1>
+            </div>
+            <p class="subtitle typing-effect">A journey of two hearts becoming one</p>
+            
+            <!-- Animated love meter -->
+            <div class="love-meter">
+                <div class="meter-label">Love Level</div>
+                <div class="meter-bar">
+                    <div class="meter-fill"></div>
+                    <span class="meter-text">∞ Infinite</span>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator pulse-glow">
+                <span>Scroll to explore</span>
+                <div class="arrow-down"></div>
+            </div>
+        </div>
+        
+        <!-- Floating 3D hearts -->
+        <canvas id="hearts-canvas"></canvas>
+    </section>
+
+    <!-- Countdown Timer Section -->
+    <section class="countdown-section" id="countdown">
+        <div class="container">
+            <h2 class="countdown-title reveal-text">Our Time Together</h2>
+            <div class="countdown-grid">
+                <div class="countdown-box magnetic-element">
+                    <span class="countdown-number" id="years">0</span>
+                    <span class="countdown-label">Years</span>
+                </div>
+                <div class="countdown-box magnetic-element">
+                    <span class="countdown-number" id="months">0</span>
+                    <span class="countdown-label">Months</span>
+                </div>
+                <div class="countdown-box magnetic-element">
+                    <span class="countdown-number" id="days">0</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-box magnetic-element">
+                    <span class="countdown-number" id="hours">0</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+            </div>
+            <p class="countdown-subtitle gradient-text">Since we started our beautiful journey together</p>
+            <p class="countdown-date shimmer">❤️ Started: <span id="start-date">16 November 2024</span></p>
+        </div>
+    </section>
+
+    <!-- How We Met Section -->
+    <section class="story-section" id="how-we-met">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🏁</span>
+                <h2>How We Met</h2>
+            </div>
+            <div class="story-content">
+                <p class="story-text">
+                    It was 2023.
+The year Rugby World Cup turned the whole country green and gold.
+South Africa had just lifted the trophy, and the atmosphere at res was electric.
+
+That's when I heard her.
+
+Not in a dramatic slow-motion movie way…
+But in the corridor. She was singing.
+
+And for a second, everything else faded.
+
+I didn't even see her yet, I heard her first.
+And something about that moment made me stop.
+
+Later, outside the study room, as she was heading in to focus on her books, we spoke for the first time. It wasn't planned. It wasn't rehearsed.
+
+Just two people, a hallway, and a simple conversation that changed everything.
+
+We exchanged numbers that night.
+
+And I didn't know it yet…
+But that small moment in a res corridor during South Africa's World Cup victory?
+
+That was the beginning of us. ❤️
+                </p>
+                <div class="story-image-placeholder">
+                    <span>📍 The place where it all began</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- First Conversation Section -->
+    <section class="story-section" id="first-conversation">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">💬</span>
+                <h2>Our First Conversation</h2>
+            </div>
+            <div class="chat-container">
+                <div class="chat-message left">
+                    <div class="message-bubble">
+                        <p>You were really loud when you were singing😭😂😂</p>
+                    </div>
+                </div>
+                <div class="chat-message right">
+                    <div class="message-bubble">
+                        <p>LOL, I thought I was alone😭</p>
+                    </div>
+                </div>
+                <div class="chat-message left">
+                    <div class="message-bubble">
+                        <p>Aii you killed me😂</p>
+                    </div>
+                </div>
+                <div class="chat-message right">
+                    <div class="message-bubble">
+                        <p>What a handsome man you are❤️</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Timeline Section -->
+    <section class="story-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📅</span>
+                <h2>Our Journey Together</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">May 2025</div>
+                        <h3 class="timeline-title">First Date</h3>
+                        <p class="timeline-description">
+                            We went to Rosebank Mall.
+
+Nothing too fancy. Just us.
+
+We played bowling and pretended we were pros.
+Then we went to the arcade and got a little competitive.
+
+And of course… she won.
+She walked away with a soccer ball and a teddy bear like a champion.
+
+After that, we had dinner and just talked.
+
+It wasn't about where we were.
+It was about how it felt.
+
+And it felt good.
+Easy. Natural. Right. ❤️
+                        </p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">From the beginning</div>
+                        <h3 class="timeline-title">First "I Love You"</h3>
+                        <p class="timeline-description">
+                            The funny thing is… she said "I love you" first.
+And she didn't hesitate.
+
+From the beginning, she would say it so confidently, so naturally.
+
+I would always respond with, "I love you too."
+
+But apparently that wasn't enough.
+She would get mad because I kept saying "too."
+
+So I had to evolve.
+
+From "I love you too"…
+to "I love you more."
+
+And now it's not even about who loves who more.
+
+It's just us. ❤️
+                        </p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 2025</div>
+                        <h3 class="timeline-title">Memorable Trip</h3>
+                        <p class="timeline-description">
+                            For my birthday, we went to Gold Reef City.
+
+She was excited… until the rides started.
+At some point she felt like she was going to vomit, but she powered through like a soldier.
+
+We went on the water boats and got completely drenched.
+So drenched it honestly looked like we had peed on ourselves.
+
+We kept playing those obviously rigged games, trying to win something, refusing to give up.
+Then we had pizza — and somehow she kept choosing the biggest slices every single time. Completely unfair.
+
+By the end of it, we were soaked, tired, laughing non-stop, and couldn't wait to get back to res.
+
+It wasn't perfect.
+It was messy, loud, and hilarious.
+
+And it was one of the best birthdays I've ever had. ❤️
+                        </p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2025</div>
+                        <h3 class="timeline-title">Special Milestone</h3>
+                        <p class="timeline-description">
+                            The day you met my mom and my brother wasn't planned.
+
+I was in ICU.
+
+And then I saw you walk in… with my family.
+
+You looked like you wanted to cry.
+But you were trying to be strong for me.
+
+And seeing you there, standing next to my brother, showing up when it really mattered, gave me strength to keep fighting.
+
+After that, you became a regular visitor.
+The nurses would always ask me who you were.
+
+I'd say, "That's my girlfriend."
+
+They'd joke and say they were going to tell my mom.
+
+But my mom already knew about you.
+
+And in that moment, you weren't just my girlfriend anymore.
+
+You were family. 🤍
+                        </p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Present</div>
+                        <h3 class="timeline-title">Today & Forever</h3>
+                        <p class="timeline-description">
+                            And our story continues... with many more beautiful chapters to write together ❤️
+                        </p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Collage Heart Section -->
+    <section class="story-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📸</span>
+                <h2>Our Memories</h2>
+                <p class="section-subtitle">Hover over the heart to see our beautiful moments</p>
+            </div>
+            <div class="heart-collage-container">
+                <div class="heart-shape">
+                    <div class="photo-spot spot-1">
+                        <img src="photo1.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">First date</div>
+                    </div>
+                    <div class="photo-spot spot-2">
+                        <img src="photo2.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Adventure time</div>
+                    </div>
+                    <div class="photo-spot spot-3">
+                        <img src="photo3.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Happy moment</div>
+                    </div>
+                    <div class="photo-spot spot-4">
+                        <img src="photo4.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Together</div>
+                    </div>
+                    <div class="photo-spot spot-5">
+                        <img src="photo5.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Favorite memory</div>
+                    </div>
+                    <div class="photo-spot spot-6">
+                        <img src="photo6.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Silly us</div>
+                    </div>
+                    <div class="photo-spot spot-7">
+                        <img src="photo7.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Beautiful day</div>
+                    </div>
+                    <div class="photo-spot spot-8">
+                        <img src="photo8.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Love this</div>
+                    </div>
+                    <div class="photo-spot spot-9">
+                        <img src="photo9.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="photo-caption-hover">Perfect moment</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Polaroid Photo Gallery Section -->
+    <section class="story-section" id="polaroid-gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📷</span>
+                <h2>Polaroid Memories</h2>
+                <p class="section-subtitle">Click any photo to see it larger</p>
+            </div>
+            <div class="polaroid-container">
+                <div class="polaroid" style="transform: rotate(-5deg); top: 20px; left: 10%;">
+                    <div class="polaroid-photo">
+                        <img src="photo1.jpg" alt="Our first date" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Our first date ❤️</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(3deg); top: 50px; left: 25%;">
+                    <div class="polaroid-photo">
+                        <img src="photo10.jpg" alt="Gold Reef" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Gold Reef Adventure 🎢</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(-2deg); top: 10px; left: 45%;">
+                    <div class="polaroid-photo">
+                        <img src="photo11.jpg" alt="Us" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Just us 💕</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(4deg); top: 60px; left: 65%;">
+                    <div class="polaroid-photo">
+                        <img src="photo12.jpg" alt="Happy" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Happy moment 😊</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(-4deg); top: 30px; left: 82%;">
+                    <div class="polaroid-photo">
+                        <img src="photo13.jpg" alt="Together" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Forever together 💑</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(2deg); top: 280px; left: 5%;">
+                    <div class="polaroid-photo">
+                        <img src="photo14.jpg" alt="Silly" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Silly times 😂</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(-3deg); top: 250px; left: 28%;">
+                    <div class="polaroid-photo">
+                        <img src="photo15.jpg" alt="Date night" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Date night 🌙</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(5deg); top: 290px; left: 50%;">
+                    <div class="polaroid-photo">
+                        <img src="photo16.jpg" alt="Perfect day" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">Perfect day ☀️</div>
+                </div>
+
+                <div class="polaroid" style="transform: rotate(-2deg); top: 260px; left: 72%;">
+                    <div class="polaroid-photo">
+                        <img src="photo8.jpg" alt="Favorite" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="polaroid-caption">My favorite 💖</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Quiz Section -->
+    <section class="story-section" id="science-quiz">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🧪</span>
+                <h2>For My Future Scientist</h2>
+                <p class="section-subtitle">Test your knowledge - Easy to Hard! ❤️</p>
+            </div>
+            
+            <div class="quiz-container">
+                <!-- Difficulty Selection -->
+                <div class="difficulty-selector active" id="difficultySelector">
+                    <h3 class="difficulty-title">Choose Your Level</h3>
+                    <div class="difficulty-buttons">
+                        <button class="difficulty-btn easy-btn" data-difficulty="easy">
+                            <span class="difficulty-emoji">😊</span>
+                            <span class="difficulty-label">Easy</span>
+                            <span class="difficulty-desc">Warm-up questions</span>
+                        </button>
+                        <button class="difficulty-btn medium-btn" data-difficulty="medium">
+                            <span class="difficulty-emoji">🤓</span>
+                            <span class="difficulty-label">Medium</span>
+                            <span class="difficulty-desc">Getting serious</span>
+                        </button>
+                        <button class="difficulty-btn hard-btn" data-difficulty="hard">
+                            <span class="difficulty-emoji">🔥</span>
+                            <span class="difficulty-label">Hard</span>
+                            <span class="difficulty-desc">Expert level</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- EASY LEVEL -->
+                <div class="quiz-level" id="easy-level">
+                    <div class="level-header">
+                        <span class="level-badge easy">Easy 😊</span>
+                        <h3>Level 1: Warm-Up</h3>
+                    </div>
+
+                    <div class="quiz-question active" data-question="1">
+                        <h3 class="question-title">What is the powerhouse of the cell?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">⚛️</span>
+                                <span>Nucleus</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">⚡</span>
+                                <span>Mitochondria</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧫</span>
+                                <span>Ribosome</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">📦</span>
+                                <span>Golgi Apparatus</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+
+                    <div class="quiz-question" data-question="2">
+                        <h3 class="question-title">How many bones are in the adult human body?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🦴</span>
+                                <span>186</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">🦴</span>
+                                <span>206</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🦴</span>
+                                <span>226</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🦴</span>
+                                <span>246</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+                </div>
+
+                <!-- MEDIUM LEVEL -->
+                <div class="quiz-level" id="medium-level">
+                    <div class="level-header">
+                        <span class="level-badge medium">Medium 🤓</span>
+                        <h3>Level 2: Getting Serious</h3>
+                    </div>
+
+                    <div class="quiz-question active" data-question="1">
+                        <h3 class="question-title">What type of pathogen causes malaria?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🦠</span>
+                                <span>Bacteria</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🔬</span>
+                                <span>Virus</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">🧬</span>
+                                <span>Protozoa</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🍄</span>
+                                <span>Fungus</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+
+                    <div class="quiz-question" data-question="2">
+                        <h3 class="question-title">What is the normal pH of human blood?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧪</span>
+                                <span>6.8</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧪</span>
+                                <span>7.0</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">🧪</span>
+                                <span>7.4</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧪</span>
+                                <span>7.8</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+                </div>
+
+                <!-- HARD LEVEL -->
+                <div class="quiz-level" id="hard-level">
+                    <div class="level-header">
+                        <span class="level-badge hard">Hard 🔥</span>
+                        <h3>Level 3: Expert Challenge</h3>
+                    </div>
+
+                    <div class="quiz-question active" data-question="1">
+                        <h3 class="question-title">Which enzyme unwinds the DNA double helix during replication?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧬</span>
+                                <span>DNA Polymerase</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">🧬</span>
+                                <span>Helicase</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧬</span>
+                                <span>Ligase</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">🧬</span>
+                                <span>Primase</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+
+                    <div class="quiz-question" data-question="2">
+                        <h3 class="question-title">What is the Krebs cycle also known as?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">⚡</span>
+                                <span>Calvin Cycle</span>
+                            </button>
+                            <button class="quiz-option" data-correct="true">
+                                <span class="molecule-icon">⚡</span>
+                                <span>Citric Acid Cycle</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">⚡</span>
+                                <span>Glycolysis</span>
+                            </button>
+                            <button class="quiz-option" data-correct="false">
+                                <span class="molecule-icon">⚡</span>
+                                <span>Electron Transport Chain</span>
+                            </button>
+                        </div>
+                        <div class="chemical-canvas"></div>
+                    </div>
+                </div>
+
+                <!-- Quiz Complete -->
+                <div class="quiz-complete" id="quizComplete">
+                    <div class="completion-stars">⭐⭐⭐</div>
+                    <div class="flower-garden">
+                        <div class="flower">🌸</div>
+                        <div class="flower">🌺</div>
+                        <div class="flower">🌼</div>
+                        <div class="flower">🌻</div>
+                        <div class="flower">🌷</div>
+                        <div class="flower">🌹</div>
+                    </div>
+                    <h3 class="complete-title">Amazing Work! 💖</h3>
+                    <p class="complete-message" id="completeMessage">
+                        You conquered all levels!<br>
+                        You're brilliant, dedicated, and going to change the world.<br>
+                        I'm so proud of you, my future scientist! ❤️
+                    </p>
+                    <button class="restart-btn" id="restartQuiz">Play Again 🔄</button>
+                </div>
+
+                <div class="quiz-progress" id="quizProgress">
+                    <div class="progress-info">
+                        <span id="currentLevel">Easy</span> - Question <span id="currentQ">1</span> of <span id="totalQ">2</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section class="story-section" id="music">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">🎵</span>
+                <h2>Our Music</h2>
+            </div>
+            
+            <!-- Spotify Playlist -->
+            <div class="music-player">
+                <h3 class="playlist-title">Our Special Playlist 💕</h3>
+                <p class="playlist-subtitle">Songs that remind me of us</p>
+                
+                <!-- Replace YOUR_PLAYLIST_ID with your actual Spotify playlist ID -->
+                <div class="spotify-embed">
+                    <iframe 
+                        style="border-radius: 12px" 
+                        src="https://open.spotify.com/embed/playlist/1ZEMcF1XoROIwXvvPY8uXT?si=uupyDnEgQ5OUDulJGxeJXw&pi=rcy1NefyRfWm8?utm_source=generator&theme=0" 
+                        width="100%" 
+                        height="352" 
+                        frameBorder="0" 
+                        allowfullscreen="" 
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                
+                <p class="music-note">Every song tells a part of our story ❤️</p>
+                
+                <!-- Original Song Player -->
+                <div class="music-divider">
+                    <span>Or play our special song</span>
+                </div>
+                
+                <div class="music-info">
+                    <p class="song-title">No Role Modelz</p>
+                    <p class="artist-name">J.Cole</p>
+                </div>
+                <audio id="audio-player" controls>
+                    <source src="JCole-No-Role-Modelz-(HipHopKit.com).mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <p class="music-note">This song reminds me of you every time I hear it ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open When Letters Section -->
+    <section class="story-section" id="open-when">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">📮</span>
+                <h2>Open When...</h2>
+                <p class="section-subtitle">Letters for different moments in your life</p>
+            </div>
+            <div class="letters-grid">
+                <div class="letter-envelope" data-letter="happy">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <span class="envelope-label">Open When<br>You're Happy</span>
+                        </div>
+                    </div>
+                    <div class="letter-content">
+                        <button class="close-letter">✕</button>
+                        <h3>When You're Happy 😊</h3>
+                        <p>🌸 Your Happiness
+
+I love seeing you happy.
+
+It's in the little things:
+
+Cooking together and laughing at our messy attempts
+
+Taking long walks and talking about nothing and everything
+
+Eating way too much but enjoying every bite
+
+Watching your "boring" cartoons and sappy romance movies, even when I pretend not to enjoy them
+
+Studying together, helping each other focus and grow
+
+Your joy makes every moment better.
+Your smile lights up even the ordinary days.
+
+Spending time with you, in all these little ways is what I love the most.
+And I'll always want to be part of the reason you're happy. 🤍</p>
+                    </div>
+                </div>
+
+                <div class="letter-envelope" data-letter="sad">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <span class="envelope-label">Open When<br>You're Sad</span>
+                        </div>
+                    </div>
+                    <div class="letter-content">
+                        <button class="close-letter">✕</button>
+                        <h3>When You're Sad 💙</h3>
+                        <p>I've seen you face challenges, struggle, and even fail.
+But I've also seen you work harder than anyone I know to rise again.
+
+I know you'll make it through — and not just survive, but shine.
+You'll make both me and your family proud, just like I've always believed you would.
+
+I love how determined you are, how kind your heart is, and how you can make me laugh even on rough days.
+
+Remember that every setback is just a setup for something greater and I'll be right here, cheering you on every step of the way. 🤍</p>
+                    </div>
+                </div>
+
+                <div class="letter-envelope" data-letter="miss">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <span class="envelope-label">Open When<br>You Miss Me</span>
+                        </div>
+                    </div>
+                    <div class="letter-content">
+                        <button class="close-letter">✕</button>
+                        <h3>When You Miss Me 💕</h3>
+                        <p>I miss you more than words can say.
+
+Even when we're apart, you're always on my mind, your smile, your laugh, the way you make ordinary moments unforgettable.
+
+I can't wait until we're together again, sharing meals, walks, movies, and everything in between.
+Every day apart just reminds me how lucky I am to have you.
+
+Until then, know that I'm thinking of you… always. ❤️</p>
+                    </div>
+                </div>
+
+                <div class="letter-envelope" data-letter="stressed">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <span class="envelope-label">Open When<br>You're Stressed</span>
+                        </div>
+                    </div>
+                    <div class="letter-content">
+                        <button class="close-letter">✕</button>
+                        <h3>When You're Stressed 🌸</h3>
+                        <p>No matter how tough things get, I know you're capable of handling it all.
+You're strong, smart, and resilient and you don't have to go through anything alone.
+
+If it ever feels too much, take a break. Breathe. Recharge.
+And remember… you can always call me :064 900 1962.
+I'm here to help, to listen, or just to be with you, even from afar. 🤍</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section class="story-section" id="love-letter">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-icon">💌</span>
+                <h2>A Letter From My Heart</h2>
+            </div>
+            <div class="letter-container">
+                <div class="letter-paper">
+                    <p class="letter-date">Valentine's Day 2025</p>
+                    <p class="letter-greeting">My Dearest MAMA,</p>
+                    <p class="letter-body">
+                        💖 My Heartbeat
+
+Being with you makes everything brighter.
+You make ordinary moments magical, and even the smallest things, cooking together, taking walks, watching your cartoons, studying side by side feel unforgettable.
+
+I love your determination, your laughter, your kindness, and the way you make everyone around you feel special. I love how you cheer me on, even when I doubt myself, and how you never give up, even when things get tough.
+
+Some of my favorite memories?
+The day we met in that res corridor, laughing and talking after the Rugby World Cup.
+Our first date at Rosebank Mall, where you walked away with a soccer ball and a teddy bear like a true champion.
+Gold Reef City, messy and soaked, laughing through every ride and rigged game.
+And that moment when you met my family, showing up when it mattered most.
+
+You've already made my life so full of joy. And I can't wait for the future, building dreams together, making more memories, supporting each other, and loving each other through it all.
+
+You are my happiness, my comfort, my inspiration, and my family.
+I love you more than words can ever say. ❤️
+                    </p>
+                    <p class="letter-closing">
+                        Forever yours,<br>
+                        Unathi
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Section -->
+    <section class="story-section" id="surprise">
+        <div class="container">
+            <div class="surprise-container">
+                <button class="surprise-button" id="surpriseBtn">
+                    Click for a Surprise! 💝
+                </button>
+                <div class="surprise-content" id="surpriseContent">
+                    <div class="surprise-hearts"></div>
+                    <h3 class="surprise-title">Happy Valentine's Day!</h3>
+                    <p class="surprise-message">
+                        You make every day feel like Valentine's Day ❤️
+                    </p>
+                    <div class="surprise-extra">
+                        <p>I will definetely make it up to you and you know that.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with 💕 for the most amazing person in my life</p>
+        <p class="footer-date">Valentine's Day 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
